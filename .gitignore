@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.worker-dist/
+.wrangler/
+data/
+.env
+.deploy.env
+*.log
+.DS_Store

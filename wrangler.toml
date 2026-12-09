@@ -1,0 +1,24 @@
+name = "mimo-novel-reader"
+main = "worker/index.ts"
+compatibility_date = "2025-05-01"
+
+routes = [
+  { pattern = "book.558848.xyz", custom_domain = true }
+]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+# 1. 创建 D1 数据库后，将 database_id 替换成你自己的 ID：
+#    npx wrangler d1 create mimo-novel-db
+[[d1_databases]]
+binding = "DB"
+database_name = "mimo-novel-db"
+database_id = "0a5e022f-0b1d-40c0-bad6-bb8274f76a7f"
+
+# 2. 创建 R2 存储桶（用于永久缓存 MP3 音频、封面、克隆样本）：
+#    npx wrangler r2 bucket create mimo-novel-audio
+[[r2_buckets]]
+binding = "AUDIO_BUCKET"
+bucket_name = "mimo-novel-audio"
