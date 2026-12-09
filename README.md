@@ -2,6 +2,22 @@
 
 基于 **小米 MiMo-V2.5-TTS**（三模全支持：预置精品音色 / 文字捏声 / 声音复刻）与 **小米 MiMo-V2.6 大模型** 构建的全栈中文有声小说阅读与 AI 伴读平台，原生支持 **Cloudflare Workers + D1 + R2** 云端部署与本地 Node.js 运行。
 
+## 界面演示
+
+### 书城首页 & 自动封面 / 进度跟踪
+![书城首页](./docs/screenshots/home.png)
+
+### 电脑端沉浸式阅读 & 底部有声播放器
+![电脑端阅读与听书](./docs/screenshots/reader.png)
+
+### AI 伴读工作室（自定义分析范围 + 剧情思维导图 / 多角色剧本 / 意境配图）
+![AI 伴读工作室](./docs/screenshots/ai-studio.png)
+
+### 手机端竖屏适配
+<p align="center">
+  <img src="./docs/screenshots/mobile-reader.png" alt="手机端阅读效果" width="320" />
+</p>
+
 ## 核心特性
 
 - **沉浸式阅读 & 多端适配**
